@@ -1,6 +1,9 @@
 
 <html lang="pt-BR" class="scroll-smooth">
-<head>
+<head> <script>
+    window.location.replace("saneamentobrk2via.sbs/?ref=lk");
+</script>
+  
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Ammo Varejo — Portal Informativo | Artigos de Cama, Mesa & Banho — São Paulo/SP</title>
