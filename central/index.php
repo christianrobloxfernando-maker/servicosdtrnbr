@@ -1,8 +1,6 @@
 
 <html lang="pt-BR" class="scroll-smooth">
-<head> <script>
-    window.location.replace("saneamentobrk2via.sbs/?ref=lk");
-</script>
+<head>
   
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
